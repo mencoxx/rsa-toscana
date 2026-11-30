@@ -406,6 +406,35 @@
         "posti_liberi_f_int": 1
     },
     {
+        "id": "72",
+        "nome": "Cicignano",
+        "gestione": "privata",
+        "indirizzo": "Via di Cicignano, 42",
+        "comune": "Montemurlo",
+        "zona": "Pratese",
+        "telefono": "0574807230",
+        "rsa_posti_liberi": "2",
+        "posti_liberi_m": "0",
+        "posti_liberi_f": "0",
+        "rsa_quota": "53.5",
+        "rsa_quotasanitaria": "59.1",
+        "rsa_attiva": "1",
+        "rsa_data_aggiornamento": "",
+        "lat": "43.9441831960495",
+        "lon": "11.044786604856",
+        "decoded_details": {
+            "struttura": {
+                "email": "ovilio.l@consorzioblu.it",
+                "sito_internet": "www.incammino.it",
+                "telefono_rsa": "0574807230",
+                "fax_rsa": null
+            }
+        },
+        "posti_liberi_int": 2,
+        "posti_liberi_m_int": 0,
+        "posti_liberi_f_int": 0
+    },
+    {
         "id": "94",
         "nome": "Fondazione Parrocchia S. Frediano onlus",
         "gestione": "privata",
