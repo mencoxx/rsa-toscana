@@ -210,9 +210,9 @@
         "comune": "Campiglia Marittima",
         "zona": "Bassa Val di Cecina - Val di Cornia",
         "telefono": "0565 67806",
-        "rsa_posti_liberi": "2",
+        "rsa_posti_liberi": "1",
         "posti_liberi_m": "1",
-        "posti_liberi_f": "1",
+        "posti_liberi_f": "0",
         "rsa_quota": "59.3",
         "rsa_quotasanitaria": "59.1",
         "rsa_attiva": "1",
@@ -227,9 +227,9 @@
                 "fax_rsa": "0565827535"
             }
         },
-        "posti_liberi_int": 2,
+        "posti_liberi_int": 1,
         "posti_liberi_m_int": 1,
-        "posti_liberi_f_int": 1
+        "posti_liberi_f_int": 0
     },
     {
         "id": "16",
@@ -442,9 +442,9 @@
         "comune": "Palaia",
         "zona": "Alta Val di Cecina - Val d'Era",
         "telefono": "0587 629167     0587/ 629496",
-        "rsa_posti_liberi": "2",
-        "posti_liberi_m": "2",
-        "posti_liberi_f": "2",
+        "rsa_posti_liberi": "1",
+        "posti_liberi_m": "1",
+        "posti_liberi_f": "1",
         "rsa_quota": "59",
         "rsa_quotasanitaria": "59.1",
         "rsa_attiva": "1",
@@ -459,9 +459,9 @@
                 "fax_rsa": null
             }
         },
-        "posti_liberi_int": 2,
-        "posti_liberi_m_int": 2,
-        "posti_liberi_f_int": 2
+        "posti_liberi_int": 1,
+        "posti_liberi_m_int": 1,
+        "posti_liberi_f_int": 1
     },
     {
         "id": "198",
