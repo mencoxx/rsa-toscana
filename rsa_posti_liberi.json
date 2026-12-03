@@ -406,6 +406,35 @@
         "posti_liberi_f_int": 1
     },
     {
+        "id": "125",
+        "nome": "La Collinella",
+        "gestione": "privata",
+        "indirizzo": "Via Santo Stefano, 141",
+        "comune": "Montaione",
+        "zona": "Empolese - Valdarno Inferiore",
+        "telefono": "0571 69108",
+        "rsa_posti_liberi": "2",
+        "posti_liberi_m": "",
+        "posti_liberi_f": "",
+        "rsa_quota": "59",
+        "rsa_quotasanitaria": "59.1",
+        "rsa_attiva": "1",
+        "rsa_data_aggiornamento": "",
+        "lat": "43.572039182588",
+        "lon": "10.908721174637895",
+        "decoded_details": {
+            "struttura": {
+                "email": "rsalacollinella@coopsarah.it",
+                "sito_internet": "www.coopsarah.it",
+                "telefono_rsa": "0571 69108",
+                "fax_rsa": null
+            }
+        },
+        "posti_liberi_int": 2,
+        "posti_liberi_m_int": 0,
+        "posti_liberi_f_int": 0
+    },
+    {
         "id": "72",
         "nome": "Cicignano",
         "gestione": "privata",
