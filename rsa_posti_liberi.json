@@ -464,35 +464,6 @@
         "posti_liberi_f_int": 0
     },
     {
-        "id": "94",
-        "nome": "Fondazione Parrocchia S. Frediano onlus",
-        "gestione": "privata",
-        "indirizzo": "via Giovanni XIII, 21",
-        "comune": "Palaia",
-        "zona": "Alta Val di Cecina - Val d'Era",
-        "telefono": "0587 629167     0587/ 629496",
-        "rsa_posti_liberi": "1",
-        "posti_liberi_m": "1",
-        "posti_liberi_f": "1",
-        "rsa_quota": "59",
-        "rsa_quotasanitaria": "59.1",
-        "rsa_attiva": "1",
-        "rsa_data_aggiornamento": "",
-        "lat": "43.6025064698852",
-        "lon": "10.6988416581418",
-        "decoded_details": {
-            "struttura": {
-                "email": "sanfrediano@rsaforcoli.it",
-                "sito_internet": null,
-                "telefono_rsa": "0587 629167     0587/ 629496",
-                "fax_rsa": null
-            }
-        },
-        "posti_liberi_int": 1,
-        "posti_liberi_m_int": 1,
-        "posti_liberi_f_int": 1
-    },
-    {
         "id": "198",
         "nome": "Pontremoli",
         "gestione": "privata",
