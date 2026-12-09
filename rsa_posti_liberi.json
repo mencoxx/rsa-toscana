@@ -377,6 +377,35 @@
         "posti_liberi_f_int": 1
     },
     {
+        "id": "88",
+        "nome": "Ferrucci",
+        "gestione": "pubblica",
+        "indirizzo": "Via Ferrucci, 9",
+        "comune": "Grosseto",
+        "zona": "Amiata Grossetana - Colline Metallifere - Grossetana",
+        "telefono": "0564 427807",
+        "rsa_posti_liberi": "1",
+        "posti_liberi_m": "0",
+        "posti_liberi_f": "1",
+        "rsa_quota": "52.88",
+        "rsa_quotasanitaria": "59.1",
+        "rsa_attiva": "1",
+        "rsa_data_aggiornamento": "",
+        "lat": "42.7566001385809",
+        "lon": "11.1135644240527",
+        "decoded_details": {
+            "struttura": {
+                "email": "residenze@coesoareagr.it",
+                "sito_internet": "www.coesoareagr.it",
+                "telefono_rsa": "0564 427807",
+                "fax_rsa": null
+            }
+        },
+        "posti_liberi_int": 1,
+        "posti_liberi_m_int": 0,
+        "posti_liberi_f_int": 1
+    },
+    {
         "id": "212",
         "nome": "La Vedetta",
         "gestione": "privata",
@@ -522,6 +551,35 @@
         "posti_liberi_f_int": 0
     },
     {
+        "id": "87",
+        "nome": "Fattoria di Castello",
+        "gestione": "privata",
+        "indirizzo": "Via Sdrucciolo del Castello, 33",
+        "comune": "Rosignano Marittimo",
+        "zona": "Bassa Val di Cecina - Val di Cornia",
+        "telefono": "0586 745029",
+        "rsa_posti_liberi": "2",
+        "posti_liberi_m": "2",
+        "posti_liberi_f": "0",
+        "rsa_quota": "60",
+        "rsa_quotasanitaria": "59.1",
+        "rsa_attiva": "1",
+        "rsa_data_aggiornamento": "",
+        "lat": "43.4435166626744",
+        "lon": "10.4497744019762",
+        "decoded_details": {
+            "struttura": {
+                "email": "b.purifichi@consorziosocialetirreno.eu",
+                "sito_internet": null,
+                "telefono_rsa": "0586 745029",
+                "fax_rsa": null
+            }
+        },
+        "posti_liberi_int": 2,
+        "posti_liberi_m_int": 2,
+        "posti_liberi_f_int": 0
+    },
+    {
         "id": "95",
         "nome": "Fondazione Turati Gli Alberi",
         "gestione": "privata",
@@ -578,34 +636,5 @@
         "posti_liberi_int": 1,
         "posti_liberi_m_int": 0,
         "posti_liberi_f_int": 0
-    },
-    {
-        "id": "81",
-        "nome": "Del Campana Guazzesi",
-        "gestione": "pubblica",
-        "indirizzo": "Via Bagnoli, 1",
-        "comune": "San Miniato",
-        "zona": "Empolese - Valdarno Inferiore",
-        "telefono": "0571 418252",
-        "rsa_posti_liberi": "1",
-        "posti_liberi_m": "0",
-        "posti_liberi_f": "1",
-        "rsa_quota": "55.5",
-        "rsa_quotasanitaria": "59.1",
-        "rsa_attiva": "1",
-        "rsa_data_aggiornamento": "",
-        "lat": "43.6804969582759",
-        "lon": "10.8585347564813",
-        "decoded_details": {
-            "struttura": {
-                "email": "info@delcampana.it",
-                "sito_internet": "www.delcampana.it",
-                "telefono_rsa": "0571 418252",
-                "fax_rsa": null
-            }
-        },
-        "posti_liberi_int": 1,
-        "posti_liberi_m_int": 0,
-        "posti_liberi_f_int": 1
     }
 ]
