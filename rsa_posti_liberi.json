@@ -319,6 +319,35 @@
         "posti_liberi_f_int": 2
     },
     {
+        "id": "180",
+        "nome": "OAMI Casa Serena",
+        "gestione": "privata",
+        "indirizzo": "Piazzale Aldo Moro, 5/6",
+        "comune": "Castelfranco Piandiscò",
+        "zona": "Valdarno",
+        "telefono": "055 960060 - 055 960217",
+        "rsa_posti_liberi": "0",
+        "posti_liberi_m": "1",
+        "posti_liberi_f": "0",
+        "rsa_quota": "58",
+        "rsa_quotasanitaria": "59.1",
+        "rsa_attiva": "1",
+        "rsa_data_aggiornamento": "",
+        "lat": "43.6383962304919",
+        "lon": "11.5390483873181",
+        "decoded_details": {
+            "struttura": {
+                "email": "oamicasaserena@gmail.com",
+                "sito_internet": "www.oami.it",
+                "telefono_rsa": "055 960060 - 055 960217",
+                "fax_rsa": null
+            }
+        },
+        "posti_liberi_int": 0,
+        "posti_liberi_m_int": 1,
+        "posti_liberi_f_int": 0
+    },
+    {
         "id": "98",
         "nome": "Frate Sole",
         "gestione": "privata",
@@ -341,6 +370,35 @@
                 "sito_internet": "www.korian.it",
                 "telefono_rsa": "055 915301",
                 "fax_rsa": "055/9153093"
+            }
+        },
+        "posti_liberi_int": 1,
+        "posti_liberi_m_int": 0,
+        "posti_liberi_f_int": 1
+    },
+    {
+        "id": "58",
+        "nome": "Casa di riposo Anna Lapini",
+        "gestione": "privata",
+        "indirizzo": "Via del Podesta', 86",
+        "comune": "Firenze",
+        "zona": "Firenze",
+        "telefono": "055 2047534",
+        "rsa_posti_liberi": "1",
+        "posti_liberi_m": "0",
+        "posti_liberi_f": "1",
+        "rsa_quota": "59.1",
+        "rsa_quotasanitaria": "59.1",
+        "rsa_attiva": "1",
+        "rsa_data_aggiornamento": "",
+        "lat": "43.7435391118837",
+        "lon": "11.2291293294739",
+        "decoded_details": {
+            "struttura": {
+                "email": "suorestimmatine@momax.it",
+                "sito_internet": null,
+                "telefono_rsa": "055 2047534",
+                "fax_rsa": null
             }
         },
         "posti_liberi_int": 1,
