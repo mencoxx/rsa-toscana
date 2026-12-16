@@ -39,7 +39,7 @@
         "rsa_posti_liberi": "7",
         "posti_liberi_m": "3",
         "posti_liberi_f": "4",
-        "rsa_quota": "48.5",
+        "rsa_quota": "53.5",
         "rsa_quotasanitaria": "59.1",
         "rsa_attiva": "1",
         "rsa_data_aggiornamento": "",
@@ -239,9 +239,9 @@
         "comune": "Castelfiorentino",
         "zona": "Empolese - Valdarno Inferiore",
         "telefono": "0571039237",
-        "rsa_posti_liberi": "42",
-        "posti_liberi_m": "22",
-        "posti_liberi_f": "20",
+        "rsa_posti_liberi": "25",
+        "posti_liberi_m": "25",
+        "posti_liberi_f": "25",
         "rsa_quota": "53.5",
         "rsa_quotasanitaria": "59.1",
         "rsa_attiva": "1",
@@ -256,9 +256,9 @@
                 "fax_rsa": null
             }
         },
-        "posti_liberi_int": 42,
-        "posti_liberi_m_int": 22,
-        "posti_liberi_f_int": 20
+        "posti_liberi_int": 25,
+        "posti_liberi_m_int": 25,
+        "posti_liberi_f_int": 25
     },
     {
         "id": "217",
@@ -268,9 +268,9 @@
         "comune": "Castelfiorentino",
         "zona": "Empolese - Valdarno Inferiore",
         "telefono": "0571039238",
-        "rsa_posti_liberi": "9",
-        "posti_liberi_m": "3",
-        "posti_liberi_f": "2",
+        "rsa_posti_liberi": "2",
+        "posti_liberi_m": "1",
+        "posti_liberi_f": "1",
         "rsa_quota": "53.5",
         "rsa_quotasanitaria": "59.1",
         "rsa_attiva": "1",
@@ -285,9 +285,9 @@
                 "fax_rsa": null
             }
         },
-        "posti_liberi_int": 9,
-        "posti_liberi_m_int": 3,
-        "posti_liberi_f_int": 2
+        "posti_liberi_int": 2,
+        "posti_liberi_m_int": 1,
+        "posti_liberi_f_int": 1
     },
     {
         "id": "180",
@@ -317,6 +317,35 @@
         "posti_liberi_int": 0,
         "posti_liberi_m_int": 1,
         "posti_liberi_f_int": 0
+    },
+    {
+        "id": "64",
+        "nome": "Centro Egiziano Giglioli",
+        "gestione": "pubblica",
+        "indirizzo": "Via dello Spedale, 3",
+        "comune": "Certaldo",
+        "zona": "Empolese - Valdarno Inferiore",
+        "telefono": "0571 667502 ufficio; 0571 668120 sede RSA",
+        "rsa_posti_liberi": "2",
+        "posti_liberi_m": "1",
+        "posti_liberi_f": "2",
+        "rsa_quota": "56",
+        "rsa_quotasanitaria": "59.1",
+        "rsa_attiva": "1",
+        "rsa_data_aggiornamento": "",
+        "lat": "43.5498271635741",
+        "lon": "11.0395035241881",
+        "decoded_details": {
+            "struttura": {
+                "email": "info@centrogiglioli.it",
+                "sito_internet": "www.centrogiglioli.it ",
+                "telefono_rsa": "0571 667502 ufficio; 0571 668120 sede RSA",
+                "fax_rsa": "0571667502"
+            }
+        },
+        "posti_liberi_int": 2,
+        "posti_liberi_m_int": 1,
+        "posti_liberi_f_int": 2
     },
     {
         "id": "98",
@@ -406,35 +435,6 @@
         "posti_liberi_f_int": 1
     },
     {
-        "id": "117",
-        "nome": "Istituto S. Maria",
-        "gestione": "privata",
-        "indirizzo": "Via del Governatore, 44",
-        "comune": "Livorno",
-        "zona": "Livornese",
-        "telefono": "0586 579053    3495069899",
-        "rsa_posti_liberi": "1",
-        "posti_liberi_m": "1",
-        "posti_liberi_f": "1",
-        "rsa_quota": "53.5",
-        "rsa_quotasanitaria": "59.1",
-        "rsa_attiva": "1",
-        "rsa_data_aggiornamento": "",
-        "lat": "43.4931432111629",
-        "lon": "10.3458385432638",
-        "decoded_details": {
-            "struttura": {
-                "email": "segreteria@istitutosmaria.com",
-                "sito_internet": null,
-                "telefono_rsa": "0586 579053    3495069899",
-                "fax_rsa": null
-            }
-        },
-        "posti_liberi_int": 1,
-        "posti_liberi_m_int": 1,
-        "posti_liberi_f_int": 1
-    },
-    {
         "id": "212",
         "nome": "La Vedetta",
         "gestione": "privata",
@@ -491,6 +491,35 @@
         "posti_liberi_int": 2,
         "posti_liberi_m_int": 0,
         "posti_liberi_f_int": 0
+    },
+    {
+        "id": "239",
+        "nome": "Residenza Costa d'Argento",
+        "gestione": "privata",
+        "indirizzo": "Piazza Beccaria, 3",
+        "comune": "Orbetello",
+        "zona": "Colline dell'Albegna",
+        "telefono": "0564 867129",
+        "rsa_posti_liberi": "1",
+        "posti_liberi_m": "1",
+        "posti_liberi_f": "1",
+        "rsa_quota": "65.14",
+        "rsa_quotasanitaria": "59.1",
+        "rsa_attiva": "1",
+        "rsa_data_aggiornamento": "",
+        "lat": "42.4368778522321",
+        "lon": "11.2096043706605",
+        "decoded_details": {
+            "struttura": {
+                "email": "infocostadargento@uscitadisicurezza.grosseto.it",
+                "sito_internet": "www.uscitadisicurezza.grosseto.it",
+                "telefono_rsa": "0564 867129",
+                "fax_rsa": null
+            }
+        },
+        "posti_liberi_int": 1,
+        "posti_liberi_m_int": 1,
+        "posti_liberi_f_int": 1
     },
     {
         "id": "198",
@@ -577,35 +606,6 @@
         },
         "posti_liberi_int": 2,
         "posti_liberi_m_int": 2,
-        "posti_liberi_f_int": 0
-    },
-    {
-        "id": "95",
-        "nome": "Fondazione Turati Gli Alberi",
-        "gestione": "privata",
-        "indirizzo": "Via Turati, 86",
-        "comune": "San Marcello Piteglio",
-        "zona": "Pistoiese",
-        "telefono": "0573 66032",
-        "rsa_posti_liberi": "1",
-        "posti_liberi_m": "0",
-        "posti_liberi_f": "0",
-        "rsa_quota": "63.59",
-        "rsa_quotasanitaria": "59.1",
-        "rsa_attiva": "1",
-        "rsa_data_aggiornamento": "",
-        "lat": "44.0513562622525",
-        "lon": "10.8202634541198",
-        "decoded_details": {
-            "struttura": {
-                "email": "gavinana@fondazioneturati.it",
-                "sito_internet": "www.fondazioneturati.it",
-                "telefono_rsa": "0573 66032",
-                "fax_rsa": "0573 66045"
-            }
-        },
-        "posti_liberi_int": 1,
-        "posti_liberi_m_int": 0,
         "posti_liberi_f_int": 0
     },
     {
