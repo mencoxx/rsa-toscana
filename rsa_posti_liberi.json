@@ -203,35 +203,6 @@
         "posti_liberi_f_int": 1
     },
     {
-        "id": "26",
-        "nome": "Campiglia Marittima",
-        "gestione": "pubblica",
-        "indirizzo": "Via della Liberta', 97",
-        "comune": "Campiglia Marittima",
-        "zona": "Bassa Val di Cecina - Val di Cornia",
-        "telefono": "0565 67806",
-        "rsa_posti_liberi": "1",
-        "posti_liberi_m": "1",
-        "posti_liberi_f": "0",
-        "rsa_quota": "59.3",
-        "rsa_quotasanitaria": "59.1",
-        "rsa_attiva": "1",
-        "rsa_data_aggiornamento": "",
-        "lat": "43.0589770139591",
-        "lon": "10.6246410336294",
-        "decoded_details": {
-            "struttura": {
-                "email": "c.radi@divittorio.it",
-                "sito_internet": null,
-                "telefono_rsa": "0565 67806",
-                "fax_rsa": "0565827535"
-            }
-        },
-        "posti_liberi_int": 1,
-        "posti_liberi_m_int": 1,
-        "posti_liberi_f_int": 0
-    },
-    {
         "id": "69",
         "nome": "Ciapetti - Sezione La Pieve",
         "gestione": "privata",
