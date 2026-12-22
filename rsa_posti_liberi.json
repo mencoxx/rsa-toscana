@@ -377,6 +377,35 @@
         "posti_liberi_f_int": 1
     },
     {
+        "id": "57",
+        "nome": "Casa di Riposo della Misericordia",
+        "gestione": "pubblica",
+        "indirizzo": "Via Dante Alighieri, 7",
+        "comune": "Gaiole in Chianti",
+        "zona": "Senese",
+        "telefono": "0577 749491",
+        "rsa_posti_liberi": "3",
+        "posti_liberi_m": "1",
+        "posti_liberi_f": "2",
+        "rsa_quota": "53.5",
+        "rsa_quotasanitaria": "59.1",
+        "rsa_attiva": "1",
+        "rsa_data_aggiornamento": "",
+        "lat": "43.4680266295903",
+        "lon": "11.4355672644191",
+        "decoded_details": {
+            "struttura": {
+                "email": "info@casariposogaiole.it",
+                "sito_internet": "www.casariposogaiole.it",
+                "telefono_rsa": "0577 749491",
+                "fax_rsa": "0577 749131"
+            }
+        },
+        "posti_liberi_int": 3,
+        "posti_liberi_m_int": 1,
+        "posti_liberi_f_int": 2
+    },
+    {
         "id": "212",
         "nome": "La Vedetta",
         "gestione": "privata",
@@ -404,35 +433,6 @@
         "posti_liberi_int": 2,
         "posti_liberi_m_int": 1,
         "posti_liberi_f_int": 1
-    },
-    {
-        "id": "125",
-        "nome": "La Collinella",
-        "gestione": "privata",
-        "indirizzo": "Via Santo Stefano, 141",
-        "comune": "Montaione",
-        "zona": "Empolese - Valdarno Inferiore",
-        "telefono": "0571 69108",
-        "rsa_posti_liberi": "1",
-        "posti_liberi_m": "",
-        "posti_liberi_f": "",
-        "rsa_quota": "59",
-        "rsa_quotasanitaria": "59.1",
-        "rsa_attiva": "1",
-        "rsa_data_aggiornamento": "",
-        "lat": "43.572039182588",
-        "lon": "10.908721174637895",
-        "decoded_details": {
-            "struttura": {
-                "email": "rsalacollinella@coopsarah.it",
-                "sito_internet": "www.coopsarah.it",
-                "telefono_rsa": "0571 69108",
-                "fax_rsa": null
-            }
-        },
-        "posti_liberi_int": 1,
-        "posti_liberi_m_int": 0,
-        "posti_liberi_f_int": 0
     },
     {
         "id": "343",
@@ -602,6 +602,35 @@
                 "sito_internet": "www.residenzequisisana.it",
                 "telefono_rsa": "0577 281281",
                 "fax_rsa": "0577 287213"
+            }
+        },
+        "posti_liberi_int": 1,
+        "posti_liberi_m_int": 0,
+        "posti_liberi_f_int": 1
+    },
+    {
+        "id": "167",
+        "nome": "Monsignor Olinto Fedi",
+        "gestione": "privata",
+        "indirizzo": "Via Olinto Fedi, 34",
+        "comune": "Signa",
+        "zona": "Fiorentina Nord-Ovest",
+        "telefono": "055 8738137",
+        "rsa_posti_liberi": "1",
+        "posti_liberi_m": "0",
+        "posti_liberi_f": "1",
+        "rsa_quota": "56.17",
+        "rsa_quotasanitaria": "59.1",
+        "rsa_attiva": "1",
+        "rsa_data_aggiornamento": "",
+        "lat": "43.7944200644599",
+        "lon": "11.126956572887",
+        "decoded_details": {
+            "struttura": {
+                "email": "info@rsaolintofedi.it",
+                "sito_internet": "www.rsaolintofedi.it",
+                "telefono_rsa": "055 8738137",
+                "fax_rsa": "055 8739096"
             }
         },
         "posti_liberi_int": 1,
