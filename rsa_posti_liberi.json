@@ -435,6 +435,35 @@
         "posti_liberi_f_int": 1
     },
     {
+        "id": "168",
+        "nome": "Montalcino",
+        "gestione": "privata",
+        "indirizzo": "Piazza Cavour, 11",
+        "comune": "Montalcino",
+        "zona": "Senese",
+        "telefono": "0577 849559",
+        "rsa_posti_liberi": "1",
+        "posti_liberi_m": "0",
+        "posti_liberi_f": "1",
+        "rsa_quota": "59.1",
+        "rsa_quotasanitaria": "59.1",
+        "rsa_attiva": "1",
+        "rsa_data_aggiornamento": "",
+        "lat": "43.0610622364136",
+        "lon": "11.4894446621032",
+        "decoded_details": {
+            "struttura": {
+                "email": "rsamontalcino@consorzio-zenit.it",
+                "sito_internet": "www.consorzio-zenit.eu",
+                "telefono_rsa": "0577 849559",
+                "fax_rsa": "0577849568"
+            }
+        },
+        "posti_liberi_int": 1,
+        "posti_liberi_m_int": 0,
+        "posti_liberi_f_int": 1
+    },
+    {
         "id": "343",
         "nome": "Villa Varoli",
         "gestione": "privata",
