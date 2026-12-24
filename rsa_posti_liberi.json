@@ -464,35 +464,6 @@
         "posti_liberi_f_int": 1
     },
     {
-        "id": "343",
-        "nome": "Villa Varoli",
-        "gestione": "privata",
-        "indirizzo": "Via dell'Appetito, 224",
-        "comune": "Monte Argentario",
-        "zona": "Colline dell'Albegna",
-        "telefono": "3428037203  3401236027",
-        "rsa_posti_liberi": "2",
-        "posti_liberi_m": "0",
-        "posti_liberi_f": "2",
-        "rsa_quota": "60",
-        "rsa_quotasanitaria": "59.1",
-        "rsa_attiva": "1",
-        "rsa_data_aggiornamento": "",
-        "lat": "42.43294",
-        "lon": "11.11952",
-        "decoded_details": {
-            "struttura": {
-                "email": "rsavillavaroli@cooplasalute.it",
-                "sito_internet": null,
-                "telefono_rsa": "3428037203  3401236027",
-                "fax_rsa": null
-            }
-        },
-        "posti_liberi_int": 2,
-        "posti_liberi_m_int": 0,
-        "posti_liberi_f_int": 2
-    },
-    {
         "id": "198",
         "nome": "Pontremoli",
         "gestione": "privata",
