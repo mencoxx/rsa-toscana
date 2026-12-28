@@ -65,9 +65,9 @@
         "comune": "Borgo San Lorenzo",
         "zona": "Mugello",
         "telefono": "0558408721",
-        "rsa_posti_liberi": "2",
-        "posti_liberi_m": "0",
-        "posti_liberi_f": "2",
+        "rsa_posti_liberi": "5",
+        "posti_liberi_m": "2",
+        "posti_liberi_f": "3",
         "rsa_quota": "65",
         "rsa_quotasanitaria": "59.1",
         "rsa_attiva": "1",
@@ -82,9 +82,9 @@
                 "fax_rsa": "055 8408009"
             }
         },
-        "posti_liberi_int": 2,
-        "posti_liberi_m_int": 0,
-        "posti_liberi_f_int": 2
+        "posti_liberi_int": 5,
+        "posti_liberi_m_int": 2,
+        "posti_liberi_f_int": 3
     },
     {
         "id": "129",
