@@ -65,9 +65,9 @@
         "comune": "Borgo San Lorenzo",
         "zona": "Mugello",
         "telefono": "0558408721",
-        "rsa_posti_liberi": "5",
+        "rsa_posti_liberi": "4",
         "posti_liberi_m": "2",
-        "posti_liberi_f": "3",
+        "posti_liberi_f": "2",
         "rsa_quota": "65",
         "rsa_quotasanitaria": "59.1",
         "rsa_attiva": "1",
@@ -82,9 +82,9 @@
                 "fax_rsa": "055 8408009"
             }
         },
-        "posti_liberi_int": 5,
+        "posti_liberi_int": 4,
         "posti_liberi_m_int": 2,
-        "posti_liberi_f_int": 3
+        "posti_liberi_f_int": 2
     },
     {
         "id": "129",
@@ -406,35 +406,6 @@
         "posti_liberi_f_int": 2
     },
     {
-        "id": "183",
-        "nome": "Opera Pia Leopoldo e Giovanni Vanni",
-        "gestione": "pubblica",
-        "indirizzo": "Via L. Vanni, 23",
-        "comune": "Impruneta",
-        "zona": "Fiorentina Sud-Est",
-        "telefono": "055 231111",
-        "rsa_posti_liberi": "1",
-        "posti_liberi_m": "1",
-        "posti_liberi_f": "1",
-        "rsa_quota": "59.3",
-        "rsa_quotasanitaria": "59.1",
-        "rsa_attiva": "1",
-        "rsa_data_aggiornamento": "",
-        "lat": "43.6861309656364",
-        "lon": "11.2536458860028",
-        "decoded_details": {
-            "struttura": {
-                "email": "INFO@OPERAPIAVANNI.IT",
-                "sito_internet": "www.operapiavanni.it",
-                "telefono_rsa": "055 231111",
-                "fax_rsa": "0552311157"
-            }
-        },
-        "posti_liberi_int": 1,
-        "posti_liberi_m_int": 1,
-        "posti_liberi_f_int": 1
-    },
-    {
         "id": "212",
         "nome": "La Vedetta",
         "gestione": "privata",
@@ -529,8 +500,8 @@
         "comune": "Rosignano Marittimo",
         "zona": "Bassa Val di Cecina - Val di Cornia",
         "telefono": "0586 745029",
-        "rsa_posti_liberi": "2",
-        "posti_liberi_m": "2",
+        "rsa_posti_liberi": "1",
+        "posti_liberi_m": "1",
         "posti_liberi_f": "0",
         "rsa_quota": "60",
         "rsa_quotasanitaria": "59.1",
@@ -546,8 +517,8 @@
                 "fax_rsa": null
             }
         },
-        "posti_liberi_int": 2,
-        "posti_liberi_m_int": 2,
+        "posti_liberi_int": 1,
+        "posti_liberi_m_int": 1,
         "posti_liberi_f_int": 0
     },
     {
@@ -578,34 +549,5 @@
         "posti_liberi_int": 1,
         "posti_liberi_m_int": 0,
         "posti_liberi_f_int": 0
-    },
-    {
-        "id": "167",
-        "nome": "Monsignor Olinto Fedi",
-        "gestione": "privata",
-        "indirizzo": "Via Olinto Fedi, 34",
-        "comune": "Signa",
-        "zona": "Fiorentina Nord-Ovest",
-        "telefono": "055 8738137",
-        "rsa_posti_liberi": "1",
-        "posti_liberi_m": "0",
-        "posti_liberi_f": "1",
-        "rsa_quota": "56.17",
-        "rsa_quotasanitaria": "59.1",
-        "rsa_attiva": "1",
-        "rsa_data_aggiornamento": "",
-        "lat": "43.7944200644599",
-        "lon": "11.126956572887",
-        "decoded_details": {
-            "struttura": {
-                "email": "info@rsaolintofedi.it",
-                "sito_internet": "www.rsaolintofedi.it",
-                "telefono_rsa": "055 8738137",
-                "fax_rsa": "055 8739096"
-            }
-        },
-        "posti_liberi_int": 1,
-        "posti_liberi_m_int": 0,
-        "posti_liberi_f_int": 1
     }
 ]
