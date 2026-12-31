@@ -297,9 +297,9 @@
         "comune": "Castelfranco Piandiscò",
         "zona": "Valdarno",
         "telefono": "055 960060 - 055 960217",
-        "rsa_posti_liberi": "0",
-        "posti_liberi_m": "1",
-        "posti_liberi_f": "0",
+        "rsa_posti_liberi": "1",
+        "posti_liberi_m": "0",
+        "posti_liberi_f": "1",
         "rsa_quota": "58",
         "rsa_quotasanitaria": "59.1",
         "rsa_attiva": "1",
@@ -314,9 +314,9 @@
                 "fax_rsa": null
             }
         },
-        "posti_liberi_int": 0,
-        "posti_liberi_m_int": 1,
-        "posti_liberi_f_int": 0
+        "posti_liberi_int": 1,
+        "posti_liberi_m_int": 0,
+        "posti_liberi_f_int": 1
     },
     {
         "id": "98",
