@@ -27,5 +27,5 @@ jobs:
         run: |
           git config --global user.name "GitHub Actions"
           git config --global user.email "actions@github.com"
-          git add rsa_posti_liberi.json risultati_rsa.html index.html
+          git add rsa_posti_liberi.json rsa_snapshot.json risultati_rsa.html index.html
           git diff --quiet && git diff --staged --quiet || (git commit -m "Aggiornamento automatico dei dati RSA [skip ci]" && git push)

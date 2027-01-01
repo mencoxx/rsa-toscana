@@ -1,0 +1,556 @@
+{
+    "snapshot_at": "2026-12-31T10:03:57Z",
+    "structures": [
+        {
+            "id": "165",
+            "nome": "Michelangelo",
+            "gestione": "privata",
+            "indirizzo": "Via Barcara 36",
+            "comune": "Aulla",
+            "zona": "Lunigiana",
+            "telefono": " 0187268732",
+            "rsa_posti_liberi": "2",
+            "posti_liberi_m": "1",
+            "posti_liberi_f": "1",
+            "rsa_quota": "53.5",
+            "rsa_quotasanitaria": "59.1",
+            "rsa_attiva": "1",
+            "rsa_data_aggiornamento": "",
+            "lat": "44.2155473652925",
+            "lon": "9.97009473880212",
+            "decoded_details": {
+                "struttura": {
+                    "email": "rsa.michelangelo@gruppolavilla.it",
+                    "sito_internet": "www.lavillaspa.it",
+                    "telefono_rsa": " 0187268732",
+                    "fax_rsa": "-"
+                }
+            },
+            "posti_liberi_int": 2,
+            "posti_liberi_m_int": 1,
+            "posti_liberi_f_int": 1
+        },
+        {
+            "id": "268",
+            "nome": "Sanatrix",
+            "gestione": "privata",
+            "indirizzo": "Viale Rimembranza, 2",
+            "comune": "Aulla",
+            "zona": "Lunigiana",
+            "telefono": "0187421730",
+            "rsa_posti_liberi": "7",
+            "posti_liberi_m": "3",
+            "posti_liberi_f": "4",
+            "rsa_quota": "53.5",
+            "rsa_quotasanitaria": "59.1",
+            "rsa_attiva": "1",
+            "rsa_data_aggiornamento": "",
+            "lat": "44.2093611662091",
+            "lon": "9.97114745876602",
+            "decoded_details": {
+                "struttura": {
+                    "email": "aulla@sereniorizzonti.it",
+                    "sito_internet": "www.sereniorizzonti.it",
+                    "telefono_rsa": "0187421730",
+                    "fax_rsa": null
+                }
+            },
+            "posti_liberi_int": 7,
+            "posti_liberi_m_int": 3,
+            "posti_liberi_f_int": 4
+        },
+        {
+            "id": "7",
+            "nome": "Anni Azzurri Beato Angelico",
+            "gestione": "privata",
+            "indirizzo": "Via Faentina, 63/a - Panicaglia",
+            "comune": "Borgo San Lorenzo",
+            "zona": "Mugello",
+            "telefono": "0558408721",
+            "rsa_posti_liberi": "4",
+            "posti_liberi_m": "2",
+            "posti_liberi_f": "2",
+            "rsa_quota": "65",
+            "rsa_quotasanitaria": "59.1",
+            "rsa_attiva": "1",
+            "rsa_data_aggiornamento": "",
+            "lat": "44.0052533887354",
+            "lon": "11.4314772273481",
+            "decoded_details": {
+                "struttura": {
+                    "email": "residenzabeatoangelico@anniazzurri.it",
+                    "sito_internet": "www.anniazzurri.it",
+                    "telefono_rsa": "0558408721",
+                    "fax_rsa": "055 8408009"
+                }
+            },
+            "posti_liberi_int": 4,
+            "posti_liberi_m_int": 2,
+            "posti_liberi_f_int": 2
+        },
+        {
+            "id": "129",
+            "nome": "La Mimosa",
+            "gestione": "privata",
+            "indirizzo": "Via Marconi, 24 - Capalle",
+            "comune": "Campi Bisenzio",
+            "zona": "Fiorentina Nord-Ovest",
+            "telefono": "055 8979401",
+            "rsa_posti_liberi": "2",
+            "posti_liberi_m": "1",
+            "posti_liberi_f": "1",
+            "rsa_quota": "65",
+            "rsa_quotasanitaria": "59.1",
+            "rsa_attiva": "1",
+            "rsa_data_aggiornamento": "",
+            "lat": "43.8364933194285",
+            "lon": "11.1345627478622",
+            "decoded_details": {
+                "struttura": {
+                    "email": "rsalamimosa@consorzio-zenit.it",
+                    "sito_internet": "www.consorzio-zenit.it",
+                    "telefono_rsa": "055 8979401",
+                    "fax_rsa": null
+                }
+            },
+            "posti_liberi_int": 2,
+            "posti_liberi_m_int": 1,
+            "posti_liberi_f_int": 1
+        },
+        {
+            "id": "220",
+            "nome": "Piccola Corte",
+            "gestione": "privata",
+            "indirizzo": "Via Mario Trapassi, 2",
+            "comune": "Campi Bisenzio",
+            "zona": "Fiorentina Nord-Ovest",
+            "telefono": "0550171586",
+            "rsa_posti_liberi": "10",
+            "posti_liberi_m": "5",
+            "posti_liberi_f": "5",
+            "rsa_quota": "62",
+            "rsa_quotasanitaria": "59.1",
+            "rsa_attiva": "1",
+            "rsa_data_aggiornamento": "",
+            "lat": "43.819615",
+            "lon": "11.12714",
+            "decoded_details": {
+                "struttura": {
+                    "email": "centralino.campi@nuovassistenza.it",
+                    "sito_internet": "www.nuovassistenza.it",
+                    "telefono_rsa": "0550171586",
+                    "fax_rsa": null
+                }
+            },
+            "posti_liberi_int": 10,
+            "posti_liberi_m_int": 5,
+            "posti_liberi_f_int": 5
+        },
+        {
+            "id": "238",
+            "nome": "Residenza Anni Azzurri Campi Bisenzio",
+            "gestione": "privata",
+            "indirizzo": "Via delle Miccine, 1 AC",
+            "comune": "Campi Bisenzio",
+            "zona": "Fiorentina Nord-Ovest",
+            "telefono": "055199751",
+            "rsa_posti_liberi": "2",
+            "posti_liberi_m": "1",
+            "posti_liberi_f": "1",
+            "rsa_quota": "64",
+            "rsa_quotasanitaria": "59.1",
+            "rsa_attiva": "1",
+            "rsa_data_aggiornamento": "",
+            "lat": "43.83451",
+            "lon": "11.108838",
+            "decoded_details": {
+                "struttura": {
+                    "email": "residenzacampibisenzio@anniazzurri.it",
+                    "sito_internet": "www.anniazzurri.it",
+                    "telefono_rsa": "055199751",
+                    "fax_rsa": null
+                }
+            },
+            "posti_liberi_int": 2,
+            "posti_liberi_m_int": 1,
+            "posti_liberi_f_int": 1
+        },
+        {
+            "id": "26",
+            "nome": "Campiglia Marittima",
+            "gestione": "pubblica",
+            "indirizzo": "Via della Liberta', 97",
+            "comune": "Campiglia Marittima",
+            "zona": "Bassa Val di Cecina - Val di Cornia",
+            "telefono": "0565 67806",
+            "rsa_posti_liberi": "1",
+            "posti_liberi_m": "0",
+            "posti_liberi_f": "1",
+            "rsa_quota": "59.3",
+            "rsa_quotasanitaria": "59.1",
+            "rsa_attiva": "1",
+            "rsa_data_aggiornamento": "",
+            "lat": "43.0589770139591",
+            "lon": "10.6246410336294",
+            "decoded_details": {
+                "struttura": {
+                    "email": "c.radi@divittorio.it",
+                    "sito_internet": null,
+                    "telefono_rsa": "0565 67806",
+                    "fax_rsa": "0565827535"
+                }
+            },
+            "posti_liberi_int": 1,
+            "posti_liberi_m_int": 0,
+            "posti_liberi_f_int": 1
+        },
+        {
+            "id": "69",
+            "nome": "Ciapetti - Sezione La Pieve",
+            "gestione": "privata",
+            "indirizzo": "Largo Propositura, 3/4",
+            "comune": "Castelfiorentino",
+            "zona": "Empolese - Valdarno Inferiore",
+            "telefono": "0571 61260",
+            "rsa_posti_liberi": "1",
+            "posti_liberi_m": "1",
+            "posti_liberi_f": "0",
+            "rsa_quota": "59",
+            "rsa_quotasanitaria": "59.1",
+            "rsa_attiva": "1",
+            "rsa_data_aggiornamento": "",
+            "lat": "43.6070430823036",
+            "lon": "10.9723478708722",
+            "decoded_details": {
+                "struttura": {
+                    "email": "casaciapettipieve@gmail.com",
+                    "sito_internet": "www.casaciapetti.it",
+                    "telefono_rsa": "0571 61260",
+                    "fax_rsa": null
+                }
+            },
+            "posti_liberi_int": 1,
+            "posti_liberi_m_int": 1,
+            "posti_liberi_f_int": 0
+        },
+        {
+            "id": "216",
+            "nome": "Mario Cappelli",
+            "gestione": "privata",
+            "indirizzo": "Via Mario Alicata, 7",
+            "comune": "Castelfiorentino",
+            "zona": "Empolese - Valdarno Inferiore",
+            "telefono": "0571039237",
+            "rsa_posti_liberi": "25",
+            "posti_liberi_m": "25",
+            "posti_liberi_f": "25",
+            "rsa_quota": "53.5",
+            "rsa_quotasanitaria": "59.1",
+            "rsa_attiva": "1",
+            "rsa_data_aggiornamento": "",
+            "lat": "43.595669",
+            "lon": "10.969443",
+            "decoded_details": {
+                "struttura": {
+                    "email": "direzione.rsacastelfiorentino@universiis.com",
+                    "sito_internet": null,
+                    "telefono_rsa": "0571039237",
+                    "fax_rsa": null
+                }
+            },
+            "posti_liberi_int": 25,
+            "posti_liberi_m_int": 25,
+            "posti_liberi_f_int": 25
+        },
+        {
+            "id": "217",
+            "nome": "Mario Cioni",
+            "gestione": "privata",
+            "indirizzo": "Via Mario Alicata, 9",
+            "comune": "Castelfiorentino",
+            "zona": "Empolese - Valdarno Inferiore",
+            "telefono": "0571039238",
+            "rsa_posti_liberi": "2",
+            "posti_liberi_m": "1",
+            "posti_liberi_f": "1",
+            "rsa_quota": "53.5",
+            "rsa_quotasanitaria": "59.1",
+            "rsa_attiva": "1",
+            "rsa_data_aggiornamento": "",
+            "lat": "43.595669",
+            "lon": "10.969443",
+            "decoded_details": {
+                "struttura": {
+                    "email": "direzione.rsacastelfiorentino@universiis.com",
+                    "sito_internet": null,
+                    "telefono_rsa": "0571039238",
+                    "fax_rsa": null
+                }
+            },
+            "posti_liberi_int": 2,
+            "posti_liberi_m_int": 1,
+            "posti_liberi_f_int": 1
+        },
+        {
+            "id": "180",
+            "nome": "OAMI Casa Serena",
+            "gestione": "privata",
+            "indirizzo": "Piazzale Aldo Moro, 5/6",
+            "comune": "Castelfranco Piandiscò",
+            "zona": "Valdarno",
+            "telefono": "055 960060 - 055 960217",
+            "rsa_posti_liberi": "1",
+            "posti_liberi_m": "0",
+            "posti_liberi_f": "1",
+            "rsa_quota": "58",
+            "rsa_quotasanitaria": "59.1",
+            "rsa_attiva": "1",
+            "rsa_data_aggiornamento": "",
+            "lat": "43.6383962304919",
+            "lon": "11.5390483873181",
+            "decoded_details": {
+                "struttura": {
+                    "email": "oamicasaserena@gmail.com",
+                    "sito_internet": "www.oami.it",
+                    "telefono_rsa": "055 960060 - 055 960217",
+                    "fax_rsa": null
+                }
+            },
+            "posti_liberi_int": 1,
+            "posti_liberi_m_int": 0,
+            "posti_liberi_f_int": 1
+        },
+        {
+            "id": "98",
+            "nome": "Frate Sole",
+            "gestione": "privata",
+            "indirizzo": "Via San Romolo, 109",
+            "comune": "Figline e Incisa Valdarno",
+            "zona": "Fiorentina Sud-Est",
+            "telefono": "055 915301",
+            "rsa_posti_liberi": "1",
+            "posti_liberi_m": "0",
+            "posti_liberi_f": "1",
+            "rsa_quota": "68",
+            "rsa_quotasanitaria": "59.1",
+            "rsa_attiva": "1",
+            "rsa_data_aggiornamento": "",
+            "lat": "43.61206183816149",
+            "lon": "11.464590885722185",
+            "decoded_details": {
+                "struttura": {
+                    "email": "rsa.fratesole@korian.it",
+                    "sito_internet": "www.korian.it",
+                    "telefono_rsa": "055 915301",
+                    "fax_rsa": "055/9153093"
+                }
+            },
+            "posti_liberi_int": 1,
+            "posti_liberi_m_int": 0,
+            "posti_liberi_f_int": 1
+        },
+        {
+            "id": "89",
+            "nome": "Fivizzano",
+            "gestione": "privata",
+            "indirizzo": "Salita S. Francesco",
+            "comune": "Fivizzano",
+            "zona": "Lunigiana",
+            "telefono": "0585-940258",
+            "rsa_posti_liberi": "3",
+            "posti_liberi_m": "2",
+            "posti_liberi_f": "1",
+            "rsa_quota": "59.3",
+            "rsa_quotasanitaria": "59.1",
+            "rsa_attiva": "1",
+            "rsa_data_aggiornamento": "",
+            "lat": "44.2666356766862",
+            "lon": "10.1179366155532",
+            "decoded_details": {
+                "struttura": {
+                    "email": "fivizzano@auroradomus.it",
+                    "sito_internet": "www.auroradomus.it",
+                    "telefono_rsa": "0585-940258",
+                    "fax_rsa": "0585-940258"
+                }
+            },
+            "posti_liberi_int": 3,
+            "posti_liberi_m_int": 2,
+            "posti_liberi_f_int": 1
+        },
+        {
+            "id": "57",
+            "nome": "Casa di Riposo della Misericordia",
+            "gestione": "pubblica",
+            "indirizzo": "Via Dante Alighieri, 7",
+            "comune": "Gaiole in Chianti",
+            "zona": "Senese",
+            "telefono": "0577 749491",
+            "rsa_posti_liberi": "3",
+            "posti_liberi_m": "1",
+            "posti_liberi_f": "2",
+            "rsa_quota": "53.5",
+            "rsa_quotasanitaria": "59.1",
+            "rsa_attiva": "1",
+            "rsa_data_aggiornamento": "",
+            "lat": "43.4680266295903",
+            "lon": "11.4355672644191",
+            "decoded_details": {
+                "struttura": {
+                    "email": "info@casariposogaiole.it",
+                    "sito_internet": "www.casariposogaiole.it",
+                    "telefono_rsa": "0577 749491",
+                    "fax_rsa": "0577 749131"
+                }
+            },
+            "posti_liberi_int": 3,
+            "posti_liberi_m_int": 1,
+            "posti_liberi_f_int": 2
+        },
+        {
+            "id": "212",
+            "nome": "La Vedetta",
+            "gestione": "privata",
+            "indirizzo": "Via della Lecceta, 3/5",
+            "comune": "Livorno",
+            "zona": "Livornese",
+            "telefono": "348/4062546",
+            "rsa_posti_liberi": "2",
+            "posti_liberi_m": "1",
+            "posti_liberi_f": "1",
+            "rsa_quota": "60",
+            "rsa_quotasanitaria": "59.1",
+            "rsa_attiva": "1",
+            "rsa_data_aggiornamento": "",
+            "lat": "43.492344",
+            "lon": "10.348299",
+            "decoded_details": {
+                "struttura": {
+                    "email": "direzione@vedettadelcolle.it",
+                    "sito_internet": "www.vedettadelcolle.it",
+                    "telefono_rsa": "348/4062546",
+                    "fax_rsa": null
+                }
+            },
+            "posti_liberi_int": 2,
+            "posti_liberi_m_int": 1,
+            "posti_liberi_f_int": 1
+        },
+        {
+            "id": "198",
+            "nome": "Pontremoli",
+            "gestione": "privata",
+            "indirizzo": "Via Porta Parma",
+            "comune": "Pontremoli",
+            "zona": "Lunigiana",
+            "telefono": "0187-462202",
+            "rsa_posti_liberi": "1",
+            "posti_liberi_m": "0",
+            "posti_liberi_f": "1",
+            "rsa_quota": "59.3",
+            "rsa_quotasanitaria": "59.1",
+            "rsa_attiva": "1",
+            "rsa_data_aggiornamento": "",
+            "lat": "44.3846675866501",
+            "lon": "9.88528252207891",
+            "decoded_details": {
+                "struttura": {
+                    "email": "pontremoli@auroradomus.it",
+                    "sito_internet": "www.auroradomus.it",
+                    "telefono_rsa": "0187-462202",
+                    "fax_rsa": "0187-462209"
+                }
+            },
+            "posti_liberi_int": 1,
+            "posti_liberi_m_int": 0,
+            "posti_liberi_f_int": 1
+        },
+        {
+            "id": "285",
+            "nome": "Soggiorno Madre Cabrini",
+            "gestione": "privata",
+            "indirizzo": "Viale Cabrini 12",
+            "comune": "Pontremoli",
+            "zona": "Lunigiana",
+            "telefono": "0187 830041",
+            "rsa_posti_liberi": "1",
+            "posti_liberi_m": "1",
+            "posti_liberi_f": "1",
+            "rsa_quota": "50",
+            "rsa_quotasanitaria": "59.1",
+            "rsa_attiva": "1",
+            "rsa_data_aggiornamento": "",
+            "lat": "44.3820206884003",
+            "lon": "9.86861412230576",
+            "decoded_details": {
+                "struttura": {
+                    "email": "madrecabrini@libero.it",
+                    "sito_internet": "www.rsamadrecabrini.it",
+                    "telefono_rsa": "0187 830041",
+                    "fax_rsa": null
+                }
+            },
+            "posti_liberi_int": 1,
+            "posti_liberi_m_int": 1,
+            "posti_liberi_f_int": 1
+        },
+        {
+            "id": "87",
+            "nome": "Fattoria di Castello",
+            "gestione": "privata",
+            "indirizzo": "Via Sdrucciolo del Castello, 33",
+            "comune": "Rosignano Marittimo",
+            "zona": "Bassa Val di Cecina - Val di Cornia",
+            "telefono": "0586 745029",
+            "rsa_posti_liberi": "1",
+            "posti_liberi_m": "1",
+            "posti_liberi_f": "0",
+            "rsa_quota": "60",
+            "rsa_quotasanitaria": "59.1",
+            "rsa_attiva": "1",
+            "rsa_data_aggiornamento": "",
+            "lat": "43.4435166626744",
+            "lon": "10.4497744019762",
+            "decoded_details": {
+                "struttura": {
+                    "email": "b.purifichi@consorziosocialetirreno.eu",
+                    "sito_internet": null,
+                    "telefono_rsa": "0586 745029",
+                    "fax_rsa": null
+                }
+            },
+            "posti_liberi_int": 1,
+            "posti_liberi_m_int": 1,
+            "posti_liberi_f_int": 0
+        },
+        {
+            "id": "96",
+            "nome": "Fondazione Turati I Fiori",
+            "gestione": "privata",
+            "indirizzo": "Via Turati, 86",
+            "comune": "San Marcello Piteglio",
+            "zona": "Pistoiese",
+            "telefono": "0573 66032",
+            "rsa_posti_liberi": "1",
+            "posti_liberi_m": "0",
+            "posti_liberi_f": "0",
+            "rsa_quota": "67",
+            "rsa_quotasanitaria": "59.1",
+            "rsa_attiva": "1",
+            "rsa_data_aggiornamento": "",
+            "lat": "44.0513562622525",
+            "lon": "10.8202634541198",
+            "decoded_details": {
+                "struttura": {
+                    "email": "gavinana@fondazioneturati.it",
+                    "sito_internet": "www.fondazioneturati.it",
+                    "telefono_rsa": "0573 66032",
+                    "fax_rsa": "0573 66045"
+                }
+            },
+            "posti_liberi_int": 1,
+            "posti_liberi_m_int": 0,
+            "posti_liberi_f_int": 0
+        }
+    ]
+}

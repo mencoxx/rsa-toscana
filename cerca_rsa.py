@@ -2,6 +2,7 @@ import urllib.request
 import json
 import base64
 import time
+from datetime import datetime, timezone
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import os
 
@@ -209,14 +210,17 @@ def main():
         json.dump(structures_with_beds, f, ensure_ascii=False, indent=4)
     print(f"Salvati dati grezzi in {output_json_path}")
 
-    generate_html_table(structures_with_beds, script_dir)
+    # Registra il momento di acquisizione riuscita; non modificare in caso di timeout.
+    snapshot_at = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+    generate_html_table(structures_with_beds, script_dir, snapshot_at)
+    snapshot_path = os.path.join(script_dir, "rsa_snapshot.json")
+    with open(snapshot_path, "w", encoding="utf-8") as f:
+        json.dump({"snapshot_at": snapshot_at, "structures": structures_with_beds},
+                  f, ensure_ascii=False, indent=4)
     
     # Crea una copia chiamata index.html per la compatibilità con GitHub Pages
-    try:
-        import shutil
-        shutil.copy2(os.path.join(script_dir, "risultati_rsa.html"), os.path.join(script_dir, "index.html"))
-    except Exception as e:
-        print(f"Errore nella creazione di index.html: {e}")
+    import shutil
+    shutil.copy2(os.path.join(script_dir, "risultati_rsa.html"), os.path.join(script_dir, "index.html"))
     
     # Caricamento automatico su GitHub (solo se non siamo su GitHub Actions)
     if "GITHUB_ACTIONS" not in os.environ:
@@ -235,8 +239,11 @@ def main():
         if token:
             print("\nAvvio caricamento dei dati su GitHub...")
             output_html_path = os.path.join(script_dir, "risultati_rsa.html")
-            upload_to_github(output_json_path, "rsa_posti_liberi.json", "mencoxx", "rsa-toscana", token)
-            upload_to_github(output_html_path, "index.html", "mencoxx", "rsa-toscana", token)
+            if not (upload_to_github(output_json_path, "rsa_posti_liberi.json", "mencoxx", "rsa-toscana", token)
+                    and upload_to_github(snapshot_path, "rsa_snapshot.json", "mencoxx", "rsa-toscana", token)
+                    and upload_to_github(output_html_path, "risultati_rsa.html", "mencoxx", "rsa-toscana", token)
+                    and upload_to_github(output_html_path, "index.html", "mencoxx", "rsa-toscana", token)):
+                raise RuntimeError("Pubblicazione GitHub incompleta; controllare i log.")
         else:
             print("\nNessun token GitHub trovato. Saltato caricamento automatico.")
     
@@ -244,7 +251,7 @@ def main():
     if "GITHUB_ACTIONS" not in os.environ:
         input("\nPremi Invio per chiudere questa finestra...")
 
-def generate_html_table(structures, output_dir):
+def generate_html_table(structures, output_dir, snapshot_at=None):
     html_content = """<!DOCTYPE html>
 <html lang="it">
 <head>
@@ -635,7 +642,9 @@ def generate_html_table(structures, output_dir):
     <div class="container">
         <header>
             <h1>RSA Toscana - Posti Liberi</h1>
-            <p>Tutte le strutture con posti letto disponibili in tempo reale, senza selezione geografica manuale</p>
+            <p>Strutture con posti letto disponibili secondo l’ultima copia dei dati regionali</p>
+            <p id="update-date" role="status" style="font-size: 0.9rem; margin-top: 0.6rem; color: #fbbf24">Verifica della data della copia in corso…</p>
+            <p style="font-size: 0.85rem">Prima di decidere, verifica la disponibilità sul <a href="https://rsa.regione.toscana.it/" style="color: #93c5fd">portale ufficiale della Regione Toscana</a> o contatta la struttura.</p>
         </header>
 
         <div class="controls-card">
@@ -688,7 +697,6 @@ def generate_html_table(structures, output_dir):
 
         <div class="stats-bar">
             <span>Trovate <strong id="count-structures">0</strong> strutture con disponibilità per un totale di <strong id="count-beds">0</strong> posti liberi</span>
-            <span id="update-date" style="font-size: 0.8rem; color: var(--text-muted)"></span>
         </div>
 
         <div class="table-responsive">
@@ -733,6 +741,7 @@ def generate_html_table(structures, output_dir):
     <script>
         // Data injected from Python (embedded fallback)
         const localRsaData = ##RSA_DATA##;
+        const localSnapshotAt = ##SNAPSHOT_AT##;
         // Comuni toscani [nome, lat, lon] per il calcolo della distanza
         const COMUNI = ##COMUNI_DATA##;
         let rsaData = [];
@@ -818,21 +827,66 @@ def generate_html_table(structures, output_dir):
         let currentSortColumn = 'comune';
         let currentSortOrder = 'asc'; // 'asc' or 'desc'
 
+        // Timestamp della stessa copia dei dati, non dell'apertura della pagina.
+        const staleAfterMs = 6 * 60 * 60 * 1000; // due intervalli del job ogni 3 ore
+        function snapshotTime(value) {
+            if (typeof value !== 'string' || !value.endsWith('Z')) return null;
+            const ms = Date.parse(value);
+            if (!Number.isFinite(ms) || ms > Date.now() + 5 * 60 * 1000) return null;
+            return new Date(ms).toISOString().replace('.000Z', 'Z') === value ? ms : null;
+        }
+
+        function validSnapshot(snapshot) {
+            return snapshot && snapshotTime(snapshot.snapshot_at) !== null &&
+                Array.isArray(snapshot.structures) && snapshot.structures.every(item =>
+                    item && ['nome', 'comune', 'indirizzo'].every(k => typeof item[k] === 'string') &&
+                    ['posti_liberi_int', 'posti_liberi_m_int', 'posti_liberi_f_int'].every(k =>
+                        Number.isInteger(item[k]) && item[k] >= 0));
+        }
+
+        function showSnapshotTime(value, source) {
+            const label = document.getElementById('update-date');
+            const ms = snapshotTime(value);
+            if (ms === null) {
+                label.textContent = source + ' · Data della copia non disponibile.';
+                label.style.color = '#fbbf24';
+                return;
+            }
+            const formatted = new Intl.DateTimeFormat('it-IT', {
+                timeZone: 'Europe/Rome', dateStyle: 'medium', timeStyle: 'short'
+            }).format(new Date(ms));
+            const stale = Date.now() - ms >= staleAfterMs;
+            label.textContent = source + ' · Copia dei dati del ' + formatted +
+                ' (ora italiana)' + (stale ? ' · Attenzione: dati non aggiornati da almeno 6 ore.' : '');
+            label.style.color = stale || source !== 'Copia online' ? '#fbbf24' : 'var(--text-secondary)';
+        }
+
         async function init() {
-            // Try to load latest data from GitHub Pages
-            const githubUrl = "https://mencoxx.github.io/rsa-toscana/rsa_posti_liberi.json";
+            const githubUrl = "https://mencoxx.github.io/rsa-toscana/rsa_snapshot.json";
+            let snapshotAt = localSnapshotAt;
+            let source = 'Copia incorporata (online non disponibile)';
+            rsaData = localRsaData;
+            const controller = new AbortController();
+            const timeout = setTimeout(() => controller.abort(), 8000);
             try {
-                const response = await fetch(githubUrl, { cache: "no-store" });
-                if (response.ok) {
-                    rsaData = await response.json();
-                    console.log("Dati aggiornati caricati da GitHub!");
+                const response = await fetch(githubUrl, { cache: "no-store", signal: controller.signal });
+                if (!response.ok) throw new Error("Server error");
+                const snapshot = await response.json();
+                if (!validSnapshot(snapshot)) throw new Error("Copia online non valida");
+                const embeddedTime = snapshotTime(localSnapshotAt);
+                if (embeddedTime !== null && embeddedTime > snapshotTime(snapshot.snapshot_at)) {
+                    source = 'Copia incorporata (più recente di quella online)';
                 } else {
-                    throw new Error("Server error");
+                    rsaData = snapshot.structures;
+                    snapshotAt = snapshot.snapshot_at;
+                    source = 'Copia online';
                 }
             } catch (e) {
-                console.log("Errore caricamento online, uso i dati locali:", e);
-                rsaData = localRsaData;
+                console.log("Caricamento online non riuscito; uso la copia incorporata:", e);
+            } finally {
+                clearTimeout(timeout);
             }
+            showSnapshotTime(snapshotAt, source);
 
             // Parse rates for sorting
             rsaData.forEach(item => {
@@ -848,14 +902,6 @@ def generate_html_table(structures, output_dir):
                 option.textContent = comune;
                 filterComune.appendChild(option);
             });
-
-            // Show last update based on most recent date in dataset
-            const dates = rsaData.map(item => item.rsa_data_aggiornamento).filter(Boolean);
-            if (dates.length > 0) {
-                dates.sort();
-                const latest = dates[dates.length - 1];
-                document.getElementById('update-date').textContent = `Ultimo aggiornamento rilevato nei dati: ${latest}`;
-            }
 
             // Distanza: popola la lista città e ripristina l'ultima scelta
             COMUNI.forEach((c, i) => {
@@ -1037,6 +1083,7 @@ def generate_html_table(structures, output_dir):
 </html>
 """
     html_content = html_content.replace("##RSA_DATA##", json.dumps(structures, ensure_ascii=False))
+    html_content = html_content.replace("##SNAPSHOT_AT##", json.dumps(snapshot_at))
     try:
         with open(os.path.join(output_dir, "comuni_toscana.json"), encoding="utf-8") as f:
             comuni = json.load(f)

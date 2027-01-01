@@ -1,6 +1,6 @@
 # 🏥 RSA Toscana — Monitoraggio Posti Liberi
 
-Applicazione desktop e pagina web per monitorare in **tempo reale** i posti letto disponibili nelle Residenze Sanitarie Assistenziali (RSA) della Regione Toscana.
+Applicazione desktop e pagina web per consultare l’ultima copia dei posti letto disponibili nelle Residenze Sanitarie Assistenziali (RSA) della Regione Toscana.
 
 I dati vengono recuperati direttamente dal portale ufficiale della Regione Toscana e aggiornati su richiesta.
 
@@ -8,7 +8,8 @@ I dati vengono recuperati direttamente dal portale ufficiale della Regione Tosca
 
 ## 🌐 Consulta la pagina web
 
-Puoi vedere i dati aggiornati direttamente dal browser, senza installare nulla:
+Puoi vedere l’ultima copia pubblicata direttamente dal browser, senza installare nulla.
+La pagina distingue la copia online da quella incorporata, avvisa se ha almeno sei ore o se la data non è nota. I dati non sono una garanzia di disponibilità in tempo reale: verifica sul portale ufficiale o contatta la struttura.
 
 👉 **[mencoxx.github.io/rsa-toscana](https://mencoxx.github.io/rsa-toscana)**
 
@@ -16,7 +17,7 @@ La pagina include:
 - Ricerca per nome struttura, comune o indirizzo
 - Filtro per comune e per genere del posto letto
 - Ordinamento per colonna
-- Retta giornaliera, contatti e data di aggiornamento per ogni struttura
+- Retta giornaliera, contatti e data della copia dei dati (ora italiana)
 
 ---
 
@@ -51,7 +52,8 @@ Regione Toscana API
         ▼
 RSA_App (scarica tutti i comuni in parallelo)
         │
-        ├─► rsa_posti_liberi.json   (dati grezzi)
+        ├─► rsa_posti_liberi.json   (dati grezzi, formato storico)
+        ├─► rsa_snapshot.json      (dati e timestamp UTC insieme)
         ├─► risultati_rsa.html      (tabella interattiva)
         └─► GitHub Pages            (pubblicazione automatica)
 ```
